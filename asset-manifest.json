@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/CV-FARRAS-/static/css/main.d7c7e1bc.css",
+    "main.js": "/CV-FARRAS-/static/js/main.34202ee5.js",
+    "index.html": "/CV-FARRAS-/index.html",
+    "main.d7c7e1bc.css.map": "/CV-FARRAS-/static/css/main.d7c7e1bc.css.map",
+    "main.34202ee5.js.map": "/CV-FARRAS-/static/js/main.34202ee5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d7c7e1bc.css",
+    "static/js/main.34202ee5.js"
+  ]
+}
